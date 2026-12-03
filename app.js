@@ -21,7 +21,7 @@
     gadget:    { label: 'ガジェット',   en: 'Gadget',    icon: '<rect x="7.5" y="3" width="9" height="18" rx="2"/><path d="M11 18h2"/>' },
     tableware: { label: '食器',         en: 'Tableware', icon: '<path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M9.5 19.6h5"/><path d="M10 8c0-1 .8-1.4.8-2.4M13.4 8c0-1 .8-1.4.8-2.4"/>' },
     kitchen:   { label: 'キッチン用品', en: 'Kitchen',   icon: '<path d="M5.5 10.5h13V17a3 3 0 0 1-3 3h-7a3 3 0 0 1-3-3z"/><path d="M4.5 10.5h15"/><path d="M10.5 8h3"/><path d="M5.5 13H3.5M18.5 13h2"/>' },
-    other:     { label: 'その他',       en: 'Other',     icon: '<path d="m12 3.5 7.5 4.2v8.6L12 20.5l-7.5-4.2V7.7z"/><path d="m4.5 7.7 7.5 4.2 7.5-4.2M12 11.9v8.6"/>' },
+    other:     { label: 'その他',       en: 'Other',     icon: '<circle cx="12" cy="12" r="6.5"/>' }, // 日用品など、こだわりのない物（2026-12-03）
   };
   const ORDER = Object.keys(CATEGORIES);
 
